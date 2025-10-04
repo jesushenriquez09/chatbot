@@ -1,0 +1,30 @@
+version: "3.1"
+
+stories:
+
+- story: camino feliz
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+  - intent: agradecer
+  - action: utter_de_nada
+  - intent: despedirse
+  - action: utter_despedida
+
+- story: agendar cita
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+  - intent: agendar_cita
+  - action: utter_agendar_cita
+  - intent: afirmar
+  - action: utter_confirmacion_cita
+
+- story: cancelar cita
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+  - intent: cancelar_cita
+  - action: utter_cancelar_cita
+  - intent: agradecer
+  - action: utter_de_nada

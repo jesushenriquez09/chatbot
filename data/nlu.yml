@@ -1,0 +1,100 @@
+version: "3.1"
+
+nlu:
+- intent: saludar
+  examples: |
+    - hola
+    - buenos días
+    - buenas tardes
+    - buenas noches
+    - qué tal
+    - cómo estás
+    - cómo te va
+    - qué más
+    - qué hubo
+    - hey
+    - qué onda
+
+- intent: despedirse
+  examples: |
+    - adiós
+    - hasta luego
+    - hasta pronto
+    - nos vemos
+    - chao
+    - me voy
+    - tengo que irme
+    - hablamos después
+    - cuídate
+
+- intent: agradecer
+  examples: |
+    - gracias
+    - muchas gracias
+    - mil gracias
+    - te lo agradezco
+    - gracias por la ayuda
+    - muy amable
+
+- intent: agendar_cita
+  examples: |
+    - quiero agendar una cita
+    - necesito pedir una cita
+    - me gustaría programar una cita
+    - reservar una cita médica
+    - quiero una cita con el [cardiólogo](especialidad)
+    - agendar cita para el [lunes](dia_semana)
+    - necesito cita con el doctor [Pérez](medico)
+    - quiero una cita el [15 de octubre](fecha)
+
+- intent: consultar_cita
+  examples: |
+    - quiero consultar mi cita
+    - qué citas tengo pendientes
+    - revisar mis citas
+    - muéstrame mi próxima cita
+    - cuándo es mi cita
+    - tengo cita agendada?
+
+- intent: cancelar_cita
+  examples: |
+    - quiero cancelar mi cita
+    - anular la cita médica
+    - cancelar la cita con el doctor [Pérez](medico)
+    - necesito cancelar mi cita del [viernes](dia_semana)
+    - cancelar cita del [20 de octubre](fecha)
+
+- intent: info_especialidades
+  examples: |
+    - qué especialidades tienen
+    - me puedes decir las especialidades disponibles
+    - qué doctores hay
+    - necesito saber los médicos disponibles
+    - hay un [dentista](especialidad)?
+
+- intent: dar_datos_personales
+  examples: |
+    - mi nombre es [Juan Pérez](nombre)
+    - me llamo [Carlos Gómez](nombre)
+    - soy [María Fernanda](nombre)
+    - mi cédula es [10234567](identificacion)
+    - mi número es [3004567890](telefono)
+    - mi correo es [juanperez@gmail.com](correo)
+
+- intent: afirmar
+  examples: |
+    - sí
+    - claro
+    - correcto
+    - exacto
+    - así es
+    - por supuesto
+
+- intent: negar
+  examples: |
+    - no
+    - para nada
+    - en absoluto
+    - negativo
+    - no quiero
+    - no es así

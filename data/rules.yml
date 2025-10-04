@@ -1,0 +1,17 @@
+version: "3.1"
+
+rules:
+- rule: Responder cuando el usuario se despide
+  steps:
+  - intent: despedirse
+  - action: utter_despedida
+
+- rule: Responder cuando el usuario saluda
+  steps:
+  - intent: saludar
+  - action: utter_saludo
+
+- rule: Responder a agradecimientos
+  steps:
+  - intent: agradecer
+  - action: utter_de_nada

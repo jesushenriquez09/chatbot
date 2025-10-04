@@ -1,0 +1,13 @@
+responses:
+  utter_saludo:
+    - text: "¡Hola! ¿En qué puedo ayudarte hoy?"
+  utter_de_nada:
+    - text: "Con gusto 😊"
+  utter_despedida:
+    - text: "¡Hasta luego! 👋"
+  utter_agendar_cita:
+    - text: "Claro, ¿para qué día te gustaría agendar la cita?"
+  utter_confirmacion_cita:
+    - text: "Listo, tu cita ha sido registrada ✅"
+  utter_cancelar_cita:
+    - text: "De acuerdo, tu cita ha sido cancelada ❌"
